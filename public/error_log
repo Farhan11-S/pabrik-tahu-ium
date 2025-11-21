@@ -1,0 +1,50 @@
+[21-Nov-2025 14:25:13 Asia/Jakarta] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'db_user'@'localhost' (using password: YES) in /home/inda5448/public_html/pak-supri.indeedscratch.my.id/app/functions.php:19
+Stack trace:
+#0 /home/inda5448/public_html/pak-supri.indeedscratch.my.id/app/functions.php(19): PDO->__construct()
+#1 /home/inda5448/public_html/pak-supri.indeedscratch.my.id/public/index.php(33): db()
+#2 {main}
+  thrown in /home/inda5448/public_html/pak-supri.indeedscratch.my.id/app/functions.php on line 19
+[21-Nov-2025 14:25:14 Asia/Jakarta] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'db_user'@'localhost' (using password: YES) in /home/inda5448/public_html/pak-supri.indeedscratch.my.id/app/functions.php:19
+Stack trace:
+#0 /home/inda5448/public_html/pak-supri.indeedscratch.my.id/app/functions.php(19): PDO->__construct()
+#1 /home/inda5448/public_html/pak-supri.indeedscratch.my.id/public/index.php(33): db()
+#2 {main}
+  thrown in /home/inda5448/public_html/pak-supri.indeedscratch.my.id/app/functions.php on line 19
+[21-Nov-2025 14:25:59 Asia/Jakarta] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'db_user'@'localhost' (using password: YES) in /home/inda5448/public_html/pak-supri.indeedscratch.my.id/app/functions.php:19
+Stack trace:
+#0 /home/inda5448/public_html/pak-supri.indeedscratch.my.id/app/functions.php(19): PDO->__construct()
+#1 /home/inda5448/public_html/pak-supri.indeedscratch.my.id/public/index.php(33): db()
+#2 {main}
+  thrown in /home/inda5448/public_html/pak-supri.indeedscratch.my.id/app/functions.php on line 19
+[21-Nov-2025 14:26:07 Asia/Jakarta] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'db_user'@'localhost' (using password: YES) in /home/inda5448/public_html/pak-supri.indeedscratch.my.id/app/functions.php:19
+Stack trace:
+#0 /home/inda5448/public_html/pak-supri.indeedscratch.my.id/app/functions.php(19): PDO->__construct()
+#1 /home/inda5448/public_html/pak-supri.indeedscratch.my.id/public/index.php(21): db()
+#2 {main}
+  thrown in /home/inda5448/public_html/pak-supri.indeedscratch.my.id/app/functions.php on line 19
+[21-Nov-2025 14:26:21 Asia/Jakarta] PHP Fatal error:  Uncaught Exception: View not found: /home/inda5448/public_html/pak-supri.indeedscratch.my.id/app/../views/about.php in /home/inda5448/public_html/pak-supri.indeedscratch.my.id/app/functions.php:31
+Stack trace:
+#0 /home/inda5448/public_html/pak-supri.indeedscratch.my.id/public/index.php(16): view()
+#1 {main}
+  thrown in /home/inda5448/public_html/pak-supri.indeedscratch.my.id/app/functions.php on line 31
+[21-Nov-2025 14:26:24 Asia/Jakarta] PHP Fatal error:  Uncaught Exception: View not found: /home/inda5448/public_html/pak-supri.indeedscratch.my.id/app/../views/about.php in /home/inda5448/public_html/pak-supri.indeedscratch.my.id/app/functions.php:31
+Stack trace:
+#0 /home/inda5448/public_html/pak-supri.indeedscratch.my.id/public/index.php(16): view()
+#1 {main}
+  thrown in /home/inda5448/public_html/pak-supri.indeedscratch.my.id/app/functions.php on line 31
+[21-Nov-2025 14:27:33 Asia/Jakarta] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'db_user'@'localhost' (using password: YES) in /home/inda5448/public_html/pak-supri.indeedscratch.my.id/app/functions.php:19
+Stack trace:
+#0 /home/inda5448/public_html/pak-supri.indeedscratch.my.id/app/functions.php(19): PDO->__construct()
+#1 /home/inda5448/public_html/pak-supri.indeedscratch.my.id/views/admin.php(7): db()
+#2 /home/inda5448/public_html/pak-supri.indeedscratch.my.id/app/functions.php(33): include('/home/inda5448/...')
+#3 /home/inda5448/public_html/pak-supri.indeedscratch.my.id/public/index.php(53): view()
+#4 {main}
+  thrown in /home/inda5448/public_html/pak-supri.indeedscratch.my.id/app/functions.php on line 19
+[21-Nov-2025 14:27:36 Asia/Jakarta] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'db_user'@'localhost' (using password: YES) in /home/inda5448/public_html/pak-supri.indeedscratch.my.id/app/functions.php:19
+Stack trace:
+#0 /home/inda5448/public_html/pak-supri.indeedscratch.my.id/app/functions.php(19): PDO->__construct()
+#1 /home/inda5448/public_html/pak-supri.indeedscratch.my.id/views/admin.php(7): db()
+#2 /home/inda5448/public_html/pak-supri.indeedscratch.my.id/app/functions.php(33): include('/home/inda5448/...')
+#3 /home/inda5448/public_html/pak-supri.indeedscratch.my.id/public/index.php(53): view()
+#4 {main}
+  thrown in /home/inda5448/public_html/pak-supri.indeedscratch.my.id/app/functions.php on line 19

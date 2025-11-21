@@ -1,0 +1,19 @@
+# /home/username/public_html/pak-supri.indeedscratch.my.id/public/.htaccess
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # Jika request adalah file nyata atau direktori nyata => jangan rewrite
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+
+  # Semua request lain dipass ke front controller index.php
+  RewriteRule ^ index.php [L,QSA]
+</IfModule>
+
+# Security: hide .env, composer files if any
+<FilesMatch "^(\.env|composer\.(json|lock)|install\.php)$">
+  Order allow,deny
+  Deny from all
+</FilesMatch>
